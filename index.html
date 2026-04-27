@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>"Founder's Runway" </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>"Founder's Runway"</h1>
+        <h3>Welcome to "Founder's Runway," a platform dedicated to empowering entrepreneurs and startups.
+            It shows runway in months, days, and gives a status (Safe, Warning, Danger) with visual feedback.
+
+        </h3>
+        <div class="card">
+            <label>Total Cash (₹)</label>
+            <input type="number" id="totalCash" placeholder="Enter total cash in ₹">
+            <br>
+            <label>Monthly Burn Rate (₹)</label>
+            <input type="number" id="burnRate" placeholder="Enter monthly burn rate in ₹">
+        </div>
+        <div class="card result" id="resultCard"> 
+            <h2 id="runway">0 Months</h2>
+            <p id="days">0 Days</p>
+            <p id="status">Enter values to see your runway</p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
